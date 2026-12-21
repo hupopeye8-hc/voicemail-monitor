@@ -2,6 +2,8 @@
 
 **[打开在线报表](https://hupopeye8-hc.github.io/voicemail-monitor/)**
 
-本期为 2026 年 9 月 22 日至 12 月 20 日的 90 天静态快照。选择国家和日期，查看监控首页、识别效果、关键词分析、识别过程与配置。各项指标口径见报表内说明。
+当前窗口为 2026-09-22 至 2026-12-20，共 90 个自然日。本期于北京时间 2026-12-21 15:27 生成。
 
-如需离线查看，请[下载 ZIP 文件](https://github.com/hupopeye8-hc/voicemail-monitor/archive/refs/heads/main.zip)，解压后用新版 Chrome 或 Edge 打开 `index.html`。文件内嵌了本期汇总数据。
+计划每周一北京时间 20:00 开始刷新，统计至上周日。两国数据通过校验后一起发布。无外呼的日期留空。可切换国家，按最近 7 天、30 天、90 天或自选区间查看。
+
+如需离线查看，请[下载 ZIP 文件](https://github.com/hupopeye8-hc/voicemail-monitor/archive/refs/heads/main.zip)，解压后用新版 Chrome 或 Edge 打开 `index.html`。
